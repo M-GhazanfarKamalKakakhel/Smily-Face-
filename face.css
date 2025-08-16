@@ -1,0 +1,106 @@
+.circle{
+    height: 500px;
+    width: 500px;
+    border: 2px solid black;
+    /* border-radius: 50%; */
+    position: absolute;
+    top: 250px;
+    left: 600px;
+    background-color: goldenrod;
+    transition: 1s ease;
+    animation: eyeanimation ease-in 2s infinite;
+
+}
+
+
+.eyes{
+    height: 60px;
+    width: 200px;
+    position: relative;
+    top: 150px;
+    left: 150px;
+}
+
+.eye1{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 2px solid black;
+    position: relative;
+    left: 20px;
+    top: 12px;
+    background-color: black;
+    transition: 1s ease;
+}
+.eye2{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    border: 2px solid black;
+    position: relative;
+    left: 130px;
+    bottom: 20px;
+    background-color: black;
+    transition: 1s ease;
+    
+}
+
+.mouth{
+    height: 80px;
+    width: 200px;
+    border: 2px solid black;
+    position: relative;
+    top: 240px;
+    left: 145px;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius: 50%;
+    background-color: brown;
+    transition: 1s ease;
+    animation: eyeanimation ease 2s infinite;
+
+}
+
+.mouth:hover{
+    border-radius: 50%;
+    box-shadow: 2px 5px 13px black;
+}
+.circle:hover{
+    border-radius: 0%;
+}
+
+#botheyes:hover{
+    border-radius: 0%;
+}
+
+@keyframes eyeanimation{
+    0%{
+       
+        background-color: white;
+        border-radius: 20px;
+        
+    }
+    20%{
+        background-color: aqua;
+        
+    }
+     30%{
+        background-color: pink;
+        border-radius: 20px;
+
+    }
+    40%{
+        background-color: red;
+        border-radius: 20px;
+    }
+     50%{
+        background-color: violet;
+       border-radius: 20px;
+        
+    }
+    100%{
+        background-color: black;
+        
+        border-radius: 20px;
+        
+    }
+}
